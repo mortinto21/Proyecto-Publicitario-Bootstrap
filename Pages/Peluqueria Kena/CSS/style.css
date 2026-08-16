@@ -1,0 +1,739 @@
+:root {
+    --color-fondo: #F6F1E7;         /* marfil cálido: fondo general del sitio */
+    --color-superficie: #FFFDF8;    /* blanco cálido: fondo de tarjetas/recuadros sobre el marfil */
+    --color-tinta: #1E1A16;         /* casi-negro cálido: texto principal y bordes */
+    --color-tinta-suave: #4A443C;   /* gris-marrón: texto secundario, menos peso visual */
+    --color-dorado: #A9803F;        /* dorado antiguo: acento principal (bordes, precios, líneas) */
+    --color-dorado-oscuro: #7C5C2B; /* dorado oscuro: hover y texto dorado sobre fondos oscuros */
+    --color-vino: #6E2A35;          /* vino profundo: acento secundario, uso puntual */
+    --color-footer-fondo: #1E1A16;  /* footer oscuro a juego con el logo (marco negro/dorado) */
+    --color-footer-texto: #F6F1E7;  /* texto claro sobre el footer oscuro */
+ 
+    --fuente-titulos: 'Playfair Display', 'PT Serif', serif; /* tipografía con carácter para h1/h2/nav */
+    --fuente-cuerpo: 'PT Serif', serif;                      /* tipografía de lectura para párrafos */
+}
+ 
+ 
+/* ==========================================================================
+   1. RESETEO Y ESTRUCTURA BASE (Aplica a todas las pantallas)
+   ========================================================================== */
+ 
+/* Resetea márgenes, paddings y define la tipografía predeterminada (cuerpo) */
+* {
+    font-family: var(--fuente-cuerpo);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-tinta);
+}
+ 
+/* #container es el padre real de header/#content/footer, por eso el Flexbox
+   vertical y el min-height de 100vh van aquí (no en body) para que el
+   footer se pegue abajo de verdad */
+#container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+ 
+/* Los títulos usan la tipografía "con carácter" y el color dorado oscuro,
+   así se distinguen del texto normal sin necesitar negrita extra */
+h1 {
+    font-family: var(--fuente-titulos);
+    font-size: clamp(1.2rem, 3vw, 2.2rem);
+    color: var(--color-tinta);
+}
+ 
+h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    color: var(--color-dorado-oscuro);
+}
+ 
+p {
+    font-size: clamp(0.8rem, 1.2vw, 1.15rem);
+    color: var(--color-tinta);
+}
+ 
+/* Enlaces: dorado por defecto, vino al pasar el mouse (el vino se reserva
+   para este tipo de "detalle de interacción" en todo el sitio) */
+a {
+    color: var(--color-dorado-oscuro);
+    transition: color 0.2s ease;
+}
+ 
+a:hover,
+a:focus-visible {
+    color: var(--color-vino);
+}
+ 
+ 
+/* ==========================================================================
+   2. ENCABEZADO Y NAVEGACIÓN (Base Móvil)
+   ========================================================================== */
+ 
+header {
+    background-color: var(--color-superficie);
+    display: flex;
+    flex-direction: column;
+    border-bottom: 3px solid var(--color-dorado); /* antes era negro; ahora la línea "firma" del sitio */
+}
+ 
+#encabezado {
+    width: 100%;
+    display: flex;
+    align-items: last baseline;
+    gap: 10px;
+    padding: 0.1rem;
+}
+ 
+#imgLogotipoKena img {
+    width: 13.1rem;
+    max-width: 215px;
+    height: auto;
+    display: block;
+}
+ 
+#kenaNav nav {
+    width: 100%;
+}
+ 
+#kenaNav ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 10px 0 15px 0;
+    padding: 0;
+}
+ 
+#kenaNav a {
+    font-family: var(--fuente-titulos);
+    font-weight: 600;
+    color: var(--color-tinta);
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent; /* reserva espacio para no saltar al hacer hover */
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+ 
+/* Subrayado dorado que aparece al pasar el mouse o al enfocar con teclado */
+#kenaNav a:hover,
+#kenaNav a:focus-visible {
+    color: var(--color-dorado-oscuro);
+    border-bottom-color: var(--color-dorado);
+}
+ 
+ 
+/* ==========================================================================
+   3. CONTENEDOR PRINCIPAL (#content)
+   ========================================================================== */
+ 
+/* flex: 1 permite que #content absorba todo el espacio en blanco y empuje el footer al fondo */
+#content {
+    flex: 1;
+    width: 100%;
+    padding: 1rem;
+}
+ 
+ 
+/* ==========================================================================
+   4. SECCIONES Y CUERPO (Base Móvil)
+   ========================================================================== */
+ 
+/* --- INICIO (Mobile) --- */
+.bloqueIndex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+ 
+.bloqueIndex p, 
+.bloqueMovil p {
+    text-align: left;
+    width: 100%;
+    margin: 0;
+}
+ 
+.bloqueIndex h2, 
+.bloqueMovil h2 {
+    align-self: flex-start;
+    margin: 0;
+}
+ 
+.hvIndex {
+    text-align: center;
+}
+ 
+/* Los botones/enlaces de llamada a la acción ("¡Míralo Aquí!", "¡Contácteme Aquí!")
+   se destacan como una píldora dorada en vez de un link suelto */
+.hvIndex a {
+    display: inline-block;
+    font-family: var(--fuente-titulos);
+    font-weight: 600;
+    color: var(--color-footer-texto);
+    background-color: var(--color-dorado-oscuro);
+    text-decoration: none;
+    padding: 0.5em 1.3em;
+    border-radius: 3px;
+    transition: background-color 0.2s ease;
+}
+ 
+.hvIndex a:hover,
+.hvIndex a:focus-visible {
+    background-color: var(--color-vino);
+    color: var(--color-footer-texto);
+}
+ 
+.imgIndex img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    border: 3px solid var(--color-dorado); /* marco dorado sutil para las fotos */
+}
+ 
+/* Invierte el orden en el segundo bloque para móviles (Texto/Botón arriba, Imagen abajo) */
+.bloqueIndex:nth-of-type(2) {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.bloqueIndex:nth-of-type(2) .bloqueMovil {
+    order: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+ 
+.bloqueIndex:nth-of-type(2) .imgIndex {
+    order: 2;
+}
+ 
+/* --- SERVICIOS (Mobile) --- */
+main #titulo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+ 
+.bloqueServicios {
+    background-color: var(--color-superficie);
+    border: 2px solid var(--color-dorado);
+    padding: 20px;
+    margin-bottom: 25px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+ 
+.bloqueServicios h2 {
+    text-align: center;
+    margin: 0 0 10px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--color-dorado);
+}
+ 
+.Servicio_Precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    text-align: justify;
+    border-bottom: 1px solid rgba(169, 128, 63, 0.25); /* línea dorada muy tenue entre servicios */
+}
+ 
+.Servicio_Precio:last-child {
+    border-bottom: none;
+}
+ 
+.Servicio_Precio span:first-child {
+    text-align: center;
+    flex: 2;
+}
+ 
+.Servicio_Precio span:last-child {
+    flex: 1; /* Ancho fijo alineado para precios */
+    text-align: center;
+    color: var(--color-dorado-oscuro); /* el precio resalta en dorado */
+    font-weight: 700;
+}
+ 
+/* La fila de encabezado ("Servicio" / "Precio Estimado") no es un precio,
+   así que no debe heredar el color dorado ni el peso extra de los precios */
+.Servicio_Precio:first-of-type span:first-child,
+.Servicio_Precio:first-of-type span:last-child {
+    color: var(--color-tinta);
+    font-weight: 400;
+}
+ 
+.Servicio_Precio:first-of-type {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border-bottom: 2px solid var(--color-dorado);
+}
+ 
+.bloqueServicios p {
+    text-align: center;
+    margin: 0;
+    padding: 10px 5px;
+}
+ 
+.nota {
+    background-color: var(--color-superficie);
+    border: 2px solid var(--color-dorado);
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto 25px auto;
+}
+ 
+.nota p {
+    color: var(--color-tinta-suave);
+    font-style: italic;
+}
+ 
+/* --- CONTACTO (Mobile) --- */
+.tarjetaContacto {
+    background-color: var(--color-superficie);
+    border: 2px solid var(--color-dorado);
+    max-width: 500px;
+    margin: 0 auto 25px auto;
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+ 
+.bloqueContacto h2 {
+    text-align: center;
+    margin: 0 0 15px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--color-dorado);
+}
+ 
+.bloqueContacto p {
+    text-align: center;
+    margin: 0 0 12px 0;
+}
+ 
+/* Dato destacado (ej. el número de WhatsApp): acá sí usamos el vino,
+   es el único texto del sitio que lo lleva, por eso llama la atención */
+.bloqueContacto p.resaltado {
+    margin-top: 20px;
+    color: var(--color-vino);
+    font-weight: 700;
+}
+ 
+.contMapa {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+ 
+.contMapa iframe {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    display: block;
+    border: 2px solid var(--color-dorado);
+}
+ 
+ 
+/* ==========================================================================
+   5. PIE DE PÁGINA / FOOTER
+   ========================================================================== */
+ 
+footer {
+    background-color: var(--color-footer-fondo);
+    color: var(--color-footer-texto);
+    border-top: 3px solid var(--color-dorado);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    flex-shrink: 0; /* Asegura que el footer nunca se reduzca de tamaño */
+    margin-top: auto; /* Fuerza el anclaje al borde inferior */
+    padding: 15px 1rem;
+}
+ 
+.contF {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 5px;
+}
+ 
+.imgF img {
+    width: 11rem;
+    height: auto;
+    display: block;
+}
+ 
+.infoContacto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+ 
+.filaInfo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+ 
+.filaInfo p {
+    font-size: 0.7rem;
+    color: var(--color-footer-texto); /* los <p> heredarían negro si no forzamos el color claro */
+}
+ 
+.icono {
+    width: 20px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+ 
+#derechos {
+    text-align: start;
+    background-color: var(--color-fondo);
+    color: var(--color-footer-texto);
+    border: 3px solid var(--color-dorado);
+    width: 100%;
+    padding: 3px 8px;
+}
+ 
+#derechos a {
+    color: var(--color-dorado); /* el link "JYA Atlas" en dorado para que se note sobre el fondo oscuro */
+}
+ 
+#derechos a:hover,
+#derechos a:focus-visible {
+    color: var(--color-footer-texto);
+}
+ 
+ 
+/* ==========================================================================
+   6. RESPONSIVE DESIGN - TABLET (768px a 1023px)
+   ========================================================================== */
+ 
+@media screen and (min-width: 768px) {
+    #encabezado {
+        width: auto;
+    }
+    
+    #kenaNav {
+        margin: 10px 0;
+        width: auto;
+    }
+ 
+    #kenaNav ul {
+        gap: 25px;
+        margin: 0;
+    }
+ 
+    main {
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        max-width: 900px;
+        margin: 0 auto;
+        justify-content: space-evenly;
+    }
+ 
+    .contF {
+        justify-content: flex-start;
+        gap: 30px;
+    }
+ 
+    .filaInfo p {
+        font-size: 0.85rem;
+    }
+}
+ 
+/* ==========================================================================
+   7. RESPONSIVE DESIGN - ESCRITORIO (1024px en adelante)
+   ========================================================================== */
+ 
+@media (min-width: 1024px) {
+ 
+    /* --- ENCABEZADO FLUIDO --- */
+    header {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        padding: 1vw 3vw; /* Padding proporcional a la pantalla */
+        gap: 2vw;
+    }
+ 
+    #encabezado {
+        display: flex;
+        align-items: center;
+        gap: 1.5vw;
+    }
+ 
+    /* El logo escala ligeramente según el monitor */
+    #imgLogotipoKena img {
+        width: clamp(13rem, 15vw, 20rem);
+        max-width: none;
+    }
+ 
+    #kenaNav nav {
+        display: flex;
+        justify-content: flex-end;
+    }
+ 
+    #kenaNav ul {
+        gap: 2.5vw;
+    }
+ 
+    #kenaNav a {
+        font-size: clamp(1rem, 1.2vw, 1.5rem);
+    }
+ 
+    /* --- CONTENEDOR PRINCIPAL FLUIDO --- */
+    #content {
+        width: 100%;
+        max-width: 90vw; /* Utiliza el 90% del ancho del monitor */
+        margin: 0 auto;
+        padding: 2vh 0;
+    }
+ 
+    /* --- INICIO EN PANTALLAS GRANDES --- */
+    #content:has(.bloqueIndex) {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+ 
+    main:has(.bloqueIndex) {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        max-width: 1600px; /* Ancho máximo ampliado para monitores grandes */
+        margin: 0 auto;
+        justify-content: space-between;
+        gap: 5vw; /* Separación proporcional al ancho de pantalla */
+        align-items: flex-start;
+    }
+ 
+    .bloqueIndex {
+        flex: 1 1 0px;
+        margin-bottom: 0;
+        gap: 1.5vw;
+    }
+ 
+    /* Tipografía fluida que crece según la pantalla */
+    .bloqueIndex h2,
+    .bloqueMovil h2 {
+        font-size: clamp(1.4rem, 2vw, 2.2rem);
+    }
+ 
+    .bloqueIndex p, 
+    .bloqueMovil p {
+        font-size: clamp(1rem, 1.2vw, 1.4rem);
+        line-height: 1.6;
+    }
+ 
+    .hvIndex a {
+        font-size: clamp(1.1rem, 1.3vw, 1.5rem);
+    }
+ 
+    /* Las imágenes ocupan todo el ancho de su columna libremente */
+    .imgIndex img {
+        width: 100%;
+        max-width: none;
+        height: auto;
+    }
+ 
+    .bloqueIndex:nth-of-type(2) .imgIndex {
+        order: 1;
+    }
+ 
+    .bloqueIndex:nth-of-type(2) .bloqueMovil {
+        order: 2;
+        width: 100%;
+    } 
+ 
+    /* --- SERVICIOS EN PANTALLAS GRANDES --- */
+    #content:has(.cuadroCatalogo) {
+        width: 100%;
+        display: block;
+    }
+    
+    main:has(.cuadroCatalogo) {
+        display: block;
+        width: 100%;
+        max-width: 1600px;
+        margin: 0 auto;
+    }
+ 
+    #titulo {
+        text-align: left;
+        margin-bottom: 1.5vh;
+        width: 100%;
+        font-size: clamp(1.5rem, 2.2vw, 2.5rem);
+    }
+ 
+    .cuadroCatalogo {
+        background-color: var(--color-superficie);
+        border: 2px solid var(--color-dorado);
+        padding: 2vw;
+        width: 100%;
+    }
+ 
+    .cuadroServicios {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: stretch;
+        width: 100%;
+    }
+ 
+    .bloqueServicios {
+        background-color: transparent; /* ya está sobre el fondo claro de .cuadroCatalogo */
+        border: none;
+        max-width: none;
+        margin: 0;
+        padding: 0 2vw;
+        flex: 1 1 0px;
+    }
+ 
+    .bloqueServicios h2 {
+        font-size: clamp(1.3rem, 1.8vw, 2rem);
+    }
+ 
+    .Servicio_Precio {
+        font-size: clamp(0.95rem, 1.1vw, 1.3rem);
+        padding: 0.8vh 0;
+    }
+ 
+    .bloqueServicios:not(:last-child) {
+        border-right: 2px solid var(--color-dorado);
+    }
+ 
+    .nota {
+        background-color: transparent;
+        border: none;
+        border-top: 2px solid var(--color-dorado);
+        max-width: 100%;
+        margin: 2vw 1.5vw 0 1.5vw;
+        padding: 2vw 1.5vw 0.5vw 1.5vw;
+    }
+ 
+    .nota p {
+        text-align: center;
+        max-width: 1000px;
+        margin: 0 auto;
+        font-size: clamp(0.95rem, 1.1vw, 1.3rem);
+    }
+ 
+    /* --- FOOTER FLUIDO --- */
+    .contF {
+        gap: 4vw;
+        padding-left: 2vw;
+    }
+ 
+    .imgF img {
+        width: clamp(11rem, 14vw, 18rem);
+    }
+ 
+    .filaInfo p {
+        font-size: clamp(0.85rem, 1vw, 1.15rem);
+    }
+ 
+    /* --- ESCRITORIO CONTACTO (Ajustado y Estético) --- */
+ 
+    #content:has(.cuadroContacto) {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+ 
+    main:has(.cuadroContacto) {
+        display: block;
+        width: 100%;
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+ 
+    /* Caja exterior con padding uniforme */
+    .cuadroContacto {
+        background-color: var(--color-superficie);
+        border: 2px solid var(--color-dorado);
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        height: 37.5rem;
+        padding: 30px; /* Padding fijo para evitar marcos desproporcionados */
+        box-sizing: border-box;
+    }
+ 
+    /* Columnas internas equilibradas */
+    .cuadroContacto .tarjetaContacto:nth-of-type(1){
+        background-color: transparent;
+        border: none;
+        max-width: none;
+        margin: 0;
+        padding: 75px 35px 60px 35px;
+        flex: 1 1 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 65px;
+    }
+ 
+    .cuadroContacto .tarjetaContacto:nth-of-type(2){
+        background-color: transparent;
+        border: none;
+        max-width: none;
+        margin: 0;
+        padding: 10px 35px; /* Espaciado lateral para separar del eje central */
+        flex: 1 1 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+ 
+    /* Línea divisoria central extendida de arriba a abajo */
+    .cuadroContacto .tarjetaContacto:first-child {
+        border-right: 2px solid var(--color-dorado);
+    }
+ 
+    /* Títulos más grandes y elegantes */
+    .bloqueContacto h2 {
+        text-align: center;
+        margin: 0 0 15px 0;
+        padding-bottom: 10px;
+        border-bottom: 2px solid var(--color-dorado);
+    }
+ 
+    /* Párrafos legibles con buen espaciado */
+    .bloqueContacto p {
+        text-align: center;
+        font-size: clamp(1.05rem, 1.2vw, 1.35rem);
+        line-height: 1.6;
+    }
+ 
+    .bloqueContacto p.resaltado {
+        font-weight: bold;
+        margin-top: 15px;
+    }
+ 
+    /* Mapa con mayor ancho y altura simétrica */
+    .contMapa iframe {
+        width: 100%;
+        max-width: 480px; /* Más ancho para llenar mejor el espacio derecho */
+        height: 240px;
+        border: 1px solid var(--color-dorado);
+        border-radius: 4px;
+        display: block;
+    }
+}

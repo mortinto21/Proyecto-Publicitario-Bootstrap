@@ -1,0 +1,282 @@
+:root {
+    /* Tonalidades de verde estilo monocromático */
+    --color-1: #459780; 
+    --color-2: #277F67; 
+    --color-3: #146B53; 
+    --color-4: #04533D; 
+    --color-5: #003728; 
+    
+    --fondo: #ffffff;
+    --texto-gris: #333333;
+}
+
+/* Reseteo básico de márgenes y tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===============================================================
+        RESPONSIVE CON CLAMP
+==================================================================*/
+
+h1 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem); 
+    color: var(--color-5); /* Verde más oscuro */
+}
+
+h2 {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    color: var(--color-4); 
+}
+
+h3 {
+    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    font-weight: 500;
+    color: var(--color-3);
+}
+
+p {
+    font-size: clamp(0.85rem, 1vw, 1rem);
+    color: var(--texto-gris);
+}
+
+a {
+    font-size: clamp(0.85rem, 1vw, 1rem);
+    color: var(--color-2);
+    font-weight: 600;
+}
+
+/* ===============================================================
+        ESTRUCTURA PRINCIPAL
+==================================================================*/
+
+/* Obliga a la página a cubrir como mínimo el 100% de la pantalla */
+body, html {
+    min-height: 100vh;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+/* 'flex-grow: 1' expande el main para empujar el footer siempre al fondo */
+#container main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-grow: 1;
+    width: 100%;
+}
+
+#container header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* ===============================================================
+        ENCABEZADO
+==================================================================*/
+
+#contEncabezado {
+    margin-top: 10px;
+    width: 98%;
+    height: auto;
+    display: grid;
+    border-bottom: 2px solid var(--color-3); /* Línea verde de división */
+    grid-template-columns: auto 1fr; /* Columna ajustada al logo + espacio para título */
+    align-items: center;
+    gap: 20px;
+}
+
+#contEncabezado img {
+    width: 100%;
+    max-width: 50px;
+    height: auto;
+    justify-self: start;
+    margin-left: 10px;
+}
+
+/* ===============================================================
+        CUERPO Y TARJETAS DE NEGOCIOS
+==================================================================*/
+
+#content {
+    width: 90%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    margin: 3rem 0;
+}
+
+/* Estilo individual de las tarjetas */
+.espNegocio {
+    width: 100%;
+    max-width: 22.1rem;
+    height: auto;
+    border: 1px solid #e0e0e0; 
+    border-radius: 12px; 
+    background-color: var(--fondo);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.24); 
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+    margin: 0 1rem;
+    transition: all 0.3s ease-out; /* Suaviza el efecto hover */
+}
+
+/* Efecto de elevación e iluminación al pasar el cursor */
+.espNegocio:hover {
+    box-shadow: 0 10px 20px rgba(20, 107, 83, 0.15); 
+    transform: translateY(-5px);
+}
+
+/* Estandarización de tamaño para las imágenes de los logos */
+.espNegocio .contImg img {
+    width: 100%;
+    height: 12rem;
+    object-fit: contain; /* Evita que las imágenes se deformen */
+}
+
+/* Espaciados internos de texto en la tarjeta */
+.contInfo h3 {
+    margin-top: 3px;
+}
+
+.contInfo h3, .contInfo h2, .contInfo p {
+    margin-bottom: 3px;
+}
+
+.contInfo {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Rellena el espacio vertical para alinear los botones inferiores */
+    justify-content: flex-start;
+}
+
+/* Enlaces de acciones en la parte inferior de las tarjetas */
+.hvNegocios {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.hvNegocios a {
+    margin: 10px 0 5px 0;
+    text-decoration: none;
+    color: black;
+}
+
+.hvNegocios a:hover {
+    color: var(--color-5);
+    text-shadow: none; 
+    text-decoration: underline;
+}
+
+/* ===============================================================
+        FOOTER (PIE DE PÁGINA)
+==================================================================*/
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 98%;
+    border-top: 2px solid var(--color-3); 
+    margin: auto auto 5px auto; /* 'margin-top: auto' ancla el footer al final de la pantalla */
+}
+
+#contentF {
+    padding: 0.5rem;
+    text-align: justify;
+}
+
+#contentF #info {
+    margin-bottom: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* Bordes en móvil para la sección de contactos */
+#contentF #contactos {
+    border-bottom: 1px solid black;
+    border-top: 1px solid black;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#contactos h2 {
+    margin-bottom: 10px;
+}
+
+#contactos ul li {
+    margin-left: 20px;
+}
+
+#contactos ul li a {
+    text-decoration: none;
+    color: var(--texto-gris);
+}
+
+#contentF #derechos {
+    margin: 10px 0 5px 0;
+    padding-top: 5px;
+}
+
+/* ===============================================================
+        MEDIA QUERIES (DISEÑO ADAPTABLE)
+==================================================================*/
+
+/* 📱 TABLETS (Acomoda las tarjetas de forma horizontal) */
+@media screen and (min-width: 768px) {
+    #content {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: stretch; /* Igualará la altura de todas las tarjetas */
+    }
+}
+
+/* ESCRITORIO (Aprovecha todo el ancho y organiza el footer en columnas) */
+@media screen and (min-width: 1024px) {
+    
+    #contEncabezado, #content, footer {
+        width: 98%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Pasa el footer de 1 columna a 3 columnas horizontales */
+    #contentF {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    /* Cambia los bordes horizontales por divisores verticales en la columna central */
+    #contentF #contactos {
+        border: none;
+        border-left: 1px solid var(--color-2); 
+        border-right: 1px solid var(--color-2);
+        padding: 0 40px;
+        margin: 0;
+        height: 6.9rem;
+        max-height: 111px;
+    }
+
+    #contentF #info, #contentF #derechos {
+        flex: 1; /* Reparte el espacio equitativamente */
+    }
+}
