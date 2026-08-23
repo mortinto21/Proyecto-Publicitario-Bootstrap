@@ -6,514 +6,534 @@
     <meta name="keywords" content="velas, artesanales, costa  rica, decoraciones, ramos">
     <meta name="description" content="Página con el catalogo de todas las velas y decoraciones de Artivelas">
     <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <title>Catálogo Artivelas</title>
 </head>
 <body>
-    <header class="header">
-        <section class="logo-img-container">
-            <img class="img-logo" src="../../../Multimedia/imgs Artivelas/Logo_Artivelas_Largo.png" alt="">   <!-- Seccion del logo -->
+    <header>
+        <section class="logo-container d-flex justify-content-center">
+            <img class="img-logo" src="../../../Multimedia/imgs Artivelas/Logo_Artivelas_Largo.png" alt="Logo de Artivelas">
         </section>
-        <section class="barraNavegacion-container">
-            <nav class="barraNavegacion">   <!-- Otras páginas del sitio -->
-                <a class="enlace-barraNavegacion" href="Inicio.html">Inicio</a> <!-- Inicio -->
-                <a class="enlace-barraNavegacion" href="Catalogo.html">Catálogo</a> <!-- Catalogo -->
-                <a class="enlace-barraNavegacion" href="Acerca de.html">Quienes Somos</a> <!-- Información -->
+
+        <section class="border-top border-bottom border-dark d-flex justify-content-center py-3">
+            <nav class="d-flex flex-row align-items-center justify-content-center gap-4 gap-lg-5">
+                <a class="text-decoration-none fst-italic text-black" href="Inicio.html">Inicio</a>
+                <a class="text-decoration-none fst-italic text-black" href="Catalogo.html">Catálogo</a>
+                <a class="text-decoration-none fst-italic text-black" href="Acerca de.html">Quienes Somos</a>
             </nav>
         </section>
     </header>
-    <main class="main-Catalogo">
-        <section class="infoVela-Catalogo-container">
-            <h2 class="infoVela-Catalogo"><i>Para un pedido de una vela personalizada por favor contactenos al Whastapp <b>6026-1973</b></i></h2>
+
+    <main class="d-flex flex-column mx-auto">
+        <!-- Información de pedidos -->
+        <section class="info-vela-catalogo bg-rosa rounded-4 py-2 mx-auto my-2">
+            <h2 class="text-center fs-6 fw-normal fst-italic mb-0">Para un pedido de una vela personalizada por favor contactenos al Whastapp<b>6026-1973</b></h2>
         </section>
-        <section class="movimientoPagina-Catalogo-container">
-            <a class="movimientoPagina-Catalogo" href="#Ramos y Decoraciones"><i>Ramos y Decoraciones</i></a>
-            <a class="movimientoPagina-Catalogo" href="#Animales"><i>Animales</i></a>
-            <a class="movimientoPagina-Catalogo" href="#Variados"><i>Velas Variadas</i></a>
+
+        <!-- Navegación del catálogo -->
+        <section class="border-top border-bottom border-dark my-2 py-2 d-flex flex-row align-items-center justify-content-around gap-2">
+            <a class="text-black fst-italic" href="#Ramos y Decoraciones">Ramos y Decoraciones</a>
+            <a class="text-black fst-italic" href="#Animales">Animales</a>
+            <a class="text-black fst-italic" href="#Variados">Velas Variadas</a>
         </section>
+
+        <!-- RAMOS Y DECORACIONES -->
         <section id="Ramos y Decoraciones">
-            <h2 class="tituloSeccion-Catalogo">Ramos y Decoraciones</h2>
-            <div class="producto-Catalogo-container">
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Simple.jpg" alt="Ramo simple de 1 vela">
-                    <div class="infoProducto-Catalogo">
-                        <p>Ramo de flor</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 12 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 000</p> <!-- Precio -->
+            <h2 class="titulo-catalogo bg-rosa text-center fst-italic py-3 px-2 rounded-4 mx-auto mb-4">Ramos y Decoraciones</h2>
+            <div class="productos-catalogo d-flex flex-row justify-content-center align-items-center flex-wrap gap-3 mb-5">
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Simple.jpg" alt="Ramo simple de 1 vela">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Ramo de flor</p>
+                        <p>Tamaño: 12 cm</p>
+                        <p>Precio: ¢1 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo2">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramos_Stich.jpg" alt="Ramo de decoracion de Stich">
-                    <div class="infoProducto-Catalogo">
-                        <p>Ramo de flores con peluche de Stich</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 40 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢10 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramos_Stich.jpg" alt="Ramo de decoracion de Stich">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Ramo de flores con peluche de Stich</p>
+                        <p>Tamaño: 40 cm</p>
+                        <p>Precio: ¢10 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Rosa.jpg" alt="Vela de Rosa pintada">
-                    <div class="infoProducto-Catalogo">
-                        <p>Rosas (Color personalizable)</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢4 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Rosa.jpg" alt="Vela de Rosa pintada">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Rosas (Color personalizable)</p>
+                        <p>Tamaño: 7.5 cm</p>
+                        <p>Precio: ¢4 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo2">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Rosa_2.jpg" alt="Rosa sin pintar">
-                    <div class="infoProducto-Catalogo">
-                        <p>Peonía (Color personalizable)</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 2.8 x 5.8 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢800</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Rosa_2.jpg" alt="Rosa sin pintar">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Peonía (Color personalizable)</p>
+                        <p>Tamaño: 2.8 x 5.8 cm</p>
+                        <p>Precio: ¢800</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_de_frutas_y_flores.jpg" alt="Ramo de velas con forma de frutas y flores">
-                    <div class="infoProducto-Catalogo">
-                        <p>Ramo de frutas y flores</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 25 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢26 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_de_frutas_y_flores.jpg" alt="Ramo de velas con forma de frutas y flores">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Ramo de frutas y flores</p>
+                        <p>Tamaño: 25 cm</p>
+                        <p>Precio: ¢26 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Tulipanes.jpeg" alt="Ramo de velas de tulipanes">
-                    <div class="infoProducto-Catalogo">
-                        <p>Ramo de tulipanes </p><!-- Nombre Producto -->
-                        <p>Tamaño: 9 cm</p><!-- Proporciones -->
-                        <p>Precio: ¢2 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Tulipanes.jpeg" alt="Ramo de velas de tulipanes">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Ramo de tulipanes</p>
+                        <p>Tamaño: 9 cm</p>
+                        <p>Precio: ¢2 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Amarillas.jpeg" alt="Ramo de velas amarillas en taza">
-                    <div class="infoProducto-Catalogo">
-                        <p>Taza de ceramica con flores 1</p><!-- Nombre Producto -->
-                        <p>Tamaño: 14 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢6 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Amarillas.jpeg" alt="Ramo de velas amarillas en taza">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Taza de ceramica con flores 1</p>
+                        <p>Tamaño: 14 cm</p>
+                        <p>Precio: ¢6 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Variadas.jpeg" alt="Ramo de velas de color variado en taza">
-                    <div class="infoProducto-Catalogo">
-                        <p>Taza de ceramica con flores 2</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 11 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢5 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Variadas.jpeg" alt="Ramo de velas de color variado en taza">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Taza de ceramica con flores 2</p>
+                        <p>Tamaño: 11 cm</p>
+                        <p>Precio: ¢5 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Mariposa_Verde.jpeg" alt="Ramo de velas color verde y decoracion de mariposa">
-                    <div class="infoProducto-Catalogo">
-                        <p>Ramo verde de flores</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 40 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢8 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Mariposa_Verde.jpeg" alt="Ramo de velas color verde y decoracion de mariposa">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Ramo verde de flores</p>
+                        <p>Tamaño: 40 cm</p>
+                        <p>Precio: ¢8 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Mariposa_Morado.jpeg" alt="Ramo de velas color morado y decoracion de mariposa">
-                    <div class="infoProducto-Catalogo">
-                        <p>Ramo morado de flores</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 40 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢8 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Ramo_Velas_Mariposa_Morado.jpeg" alt="Ramo de velas color morado y decoracion de mariposa">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Ramo morado de flores</p>
+                        <p>Tamaño: 40 cm</p>
+                        <p>Precio: ¢8 000</p>
                     </div>
                 </article>
             </div>
         </section>
 
+        <!-- ANIMALES -->
         <section id="Animales">
-            <h2 class="tituloSeccion-Catalogo">Animales</h2>
-            <div class="producto-Catalogo-container">
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Gatos_Pose_Caza.jpg" alt="Gatos en pose de caza">
-                    <div class="infoProducto-Catalogo">
-                        <p>Gatos agachados</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+            <h2 class="titulo-catalogo bg-rosa text-center fst-italic py-3 px-2 rounded-4 mx-auto mb-4">Animales</h2>
+            <div class="productos-catalogo d-flex flex-row justify-content-center align-items-center flex-wrap gap-3 mb-5">
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Gatos_Pose_Caza.jpg" alt="Gatos en pose de caza">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Gatos agachados</p>
+                        <p>Tamaño: 5 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Gatos_Sentados.jpg" alt="Gatos sentados mirando hacia arriba">
-                    <div class="infoProducto-Catalogo">
-                        <p>Gatos sentados</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Gatos_Sentados.jpg" alt="Gatos sentados mirando hacia arriba">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Gatos sentados</p>
+                        <p>Tamaño: 5 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Gatos_Sentados_2.jpg" alt="Gatos sentados mirando hacia un lado">
-                    <div class="infoProducto-Catalogo">
-                        <p>Gato grande</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 9 x 5.5 cm</p><!-- Proporciones -->
-                        <p>Precio: ¢2 600</p><!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Gatos_Sentados_2.jpg" alt="Gatos sentados mirando hacia un lado">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Gato grande</p>
+                        <p>Tamaño: 9 x 5.5 cm</p>
+                        <p>Precio: ¢2 600</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Llama (2).jpg" alt="Llama pintada">
-                    <div class="infoProducto-Catalogo">
-                        <p>Llama pintada</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 9.6 cm</p><!-- Proporciones -->
-                        <p>Precio: ¢2 700</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Llama (2).jpg" alt="Llama pintada">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Llama pintada</p>
+                        <p>Tamaño: 9.6 cm</p>
+                        <p>Precio: ¢2 700</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Oso_De_Cabeza.jpg" alt="Oso dado la vuelta - de cabeza">
-                    <div class="infoProducto-Catalogo">
-                        <p>Oso de cabeza</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 4 * 5.2 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢800 </p><!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Oso_De_Cabeza.jpg" alt="Oso dado la vuelta - de cabeza">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Oso de cabeza</p>
+                        <p>Tamaño: 4 * 5.2 cm</p>
+                        <p>Precio: ¢800</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Oso_Floral.jpg" alt="Oso hecho de flores">
-                    <div class="infoProducto-Catalogo">
-                        <p>Oso floral</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 6.8 x 5.2 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢2 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Oso_Floral.jpg" alt="Oso hecho de flores">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Oso floral</p>
+                        <p>Tamaño: 6.8 x 5.2 cm</p>
+                        <p>Precio: ¢2 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Osos_Bufandas.jpg" alt="Osos con bufanda">
-                    <div class="infoProducto-Catalogo">
-                        <p>Oso con bufanda</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5.5 x 4 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢700</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Osos_Bufandas.jpg" alt="Osos con bufanda">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Oso con bufanda</p>
+                        <p>Tamaño: 5.5 x 4 cm</p>
+                        <p>Precio: ¢700</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Osos_Revelación.jpg" alt="Osos bicolores">
-                    <div class="infoProducto-Catalogo">
-                        <p>Oso bicolor</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢3 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Osos_Revelación.jpg" alt="Osos bicolores">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Oso bicolor</p>
+                        <p>Tamaño: 7 cm</p>
+                        <p>Precio: ¢3 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Chitzu.jpg" alt="Perro Chitzu">
-                    <div class="infoProducto-Catalogo">
-                        <p>Chitzu</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7.8 x 6.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 200</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Chitzu.jpg" alt="Perro Chitzu">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Chitzu</p>
+                        <p>Tamaño: 7.8 x 6.5 cm</p>
+                        <p>Precio: ¢2 200</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Cocker_Spaniel.jpg" alt="Perro cocker spaniel">
-                    <div class="infoProducto-Catalogo">
-                        <p>Cocker Spaniel</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7.5 x 5.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000 </p><!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Cocker_Spaniel.jpg" alt="Perro cocker spaniel">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Cocker Spaniel</p>
+                        <p>Tamaño: 7.5 x 5.5 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Golden_Retriever.jpg" alt="Perro Golden Retriever">
-                    <div class="infoProducto-Catalogo">
-                        <p>Golden Retriever</p><!-- Nombre Producto -->
-                        <p>Tamaño: 9 x 3.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 600</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Golden_Retriever.jpg" alt="Perro Golden Retriever">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Golden Retriever</p>
+                        <p>Tamaño: 9 x 3.5 cm</p>
+                        <p>Precio: ¢1 600</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Mestizo.jpg" alt="Perro Mestizo">
-                    <div class="infoProducto-Catalogo">
-                        <p>Perro Mestizo</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5 x 3.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Mestizo.jpg" alt="Perro Mestizo">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Perro Mestizo</p>
+                        <p>Tamaño: 5 x 3.5 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pastor_Aleman.jpg" alt="Perro Pastor Aleman">
-                    <div class="infoProducto-Catalogo">
-                        <p>Pastor Alemán</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 9 x 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pastor_Aleman.jpg" alt="Perro Pastor Aleman">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Pastor Alemán</p>
+                        <p>Tamaño: 9 x 5 cm</p>
+                        <p>Precio: ¢2 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pequines_Maltes.jpg" alt="Perro Pequines Maltes">
-                    <div class="infoProducto-Catalogo">
-                        <p>Pequinés Máltes</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 8 x 7.7 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢2 700 </p><!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pequines_Maltes.jpg" alt="Perro Pequines Maltes">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Pequinés Máltes</p>
+                        <p>Tamaño: 8 x 7.7 cm</p>
+                        <p>Precio: ¢2 700</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pug (2).jpg" alt="Perro Pug 1">
-                    <div class="infoProducto-Catalogo">
-                        <p>Pug 1</p><!-- Nombre Producto -->
-                        <p>Tamaño: 5.5 x 4 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pug (2).jpg" alt="Perro Pug 1">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Pug 1</p>
+                        <p>Tamaño: 5.5 x 4 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pug.jpg" alt="Perro Pug 2">
-                    <div class="infoProducto-Catalogo">
-                        <p>Pug 2</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5.5 x 4 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pug.jpg" alt="Perro Pug 2">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Pug 2</p>
+                        <p>Tamaño: 5.5 x 4 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pug_2.jpg" alt="Perro Pug 3">
-                    <div class="infoProducto-Catalogo">
-                        <p>Pug 3</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5.5 x 4 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Pug_2.jpg" alt="Perro Pug 3">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Pug 3</p>
+                        <p>Tamaño: 5.5 x 4 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Sabueso.jpg" alt="Perro Sabueso">
-                    <div class="infoProducto-Catalogo">
-                        <p>Sabueso</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7.2 x 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Sabueso.jpg" alt="Perro Sabueso">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Sabueso</p>
+                        <p>Tamaño: 7.2 x 5 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Unicornio.jpg" alt="Vela de unicornio">
-                    <div class="infoProducto-Catalogo">
-                        <p>Unicornio</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Unicornio.jpg" alt="Vela de unicornio">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Unicornio</p>
+                        <p>Tamaño: 7.5 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_French_Podoll.jpeg" alt="Vela de perro French Poodle">
-                    <div class="infoProducto-Catalogo">
-                        <p>French Poodle</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5.7 x 4.6 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000 </p><!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_French_Podoll.jpeg" alt="Vela de perro French Poodle">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>French Poodle</p>
+                        <p>Tamaño: 5.7 x 4.6 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Oso_Jarra_Miel.jpeg" alt="Oso dentro de una jarra de miel">
-                    <div class="infoProducto-Catalogo">
-                        <p>Oso en jarra de miel</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 9 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500 </p><!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Oso_Jarra_Miel.jpeg" alt="Oso dentro de una jarra de miel">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Oso en jarra de miel</p>
+                        <p>Tamaño: 9 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/León.jpeg" alt="Vela con la forma de un león">
-                    <div class="infoProducto-Catalogo">
-                        <p>León</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7 x 5.7 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 200</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/León.jpeg" alt="Vela con la forma de un león">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>León</p>
+                        <p>Tamaño: 7 x 5.7 cm</p>
+                        <p>Precio: ¢1 200</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Cabeza_Unicornio.jpeg" alt="Vela con la forma de una cabeza de un unicornio sonriendo">
-                    <div class="infoProducto-Catalogo">
-                        <p>Cabeza de unicornio</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7.5 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢1 800</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Cabeza_Unicornio.jpeg" alt="Vela con la forma de una cabeza de un unicornio sonriendo">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Cabeza de unicornio</p>
+                        <p>Tamaño: 7.5 cm</p>
+                        <p>Precio: ¢1 800</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Salchicha.jpeg" alt="Vela con la forma de un perro salchicha">
-                    <div class="infoProducto-Catalogo">
-                        <p>Perro salchicha</p><!-- Nombre Producto -->
-                        <p>Tamaño: 10 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Perro_Salchicha.jpeg" alt="Vela con la forma de un perro salchicha">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Perro salchicha</p>
+                        <p>Tamaño: 10 cm</p>
+                        <p>Precio: ¢1 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Sabueso_2.jpeg" alt="Perro sabueso pintado">
-                    <div class="infoProducto-Catalogo">
-                        <p>Sabueso 2</p><!-- Nombre Producto -->
-                        <p>Tamaño: 7.2 x 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Sabueso_2.jpeg" alt="Perro sabueso pintado">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Sabueso 2</p>
+                        <p>Tamaño: 7.2 x 5 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Conejo de pascua.jpeg" alt="Conejo de pascua con huevo">
-                    <div class="infoProducto-Catalogo">
-                        <p>Conejo de pascua</p><!-- Nombre Producto -->
-                        <p>Tamaño: 8.2 x 6 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢3 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Conejo de pascua.jpeg" alt="Conejo de pascua con huevo">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Conejo de pascua</p>
+                        <p>Tamaño: 8.2 x 6 cm</p>
+                        <p>Precio: ¢3 500</p>
                     </div>
                 </article>
             </div>
         </section>
 
+        <!-- VELAS VARIADAS -->
         <section id="Variados">
-            <h2 class="tituloSeccion-Catalogo">Velas variadas</h2>
-            <div class="producto-Catalogo-container">
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Avión_2_Motores.jpg" alt="Vela de Avión">
-                    <div class="infoProducto-Catalogo">
-                        <p>Avión</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5.8 x 6 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 000s</p> <!-- Precio -->
+            <h2 class="titulo-catalogo bg-rosa text-center fst-italic py-3 px-2 rounded-4 mx-auto mb-4">Velas variadas</h2>
+            <div class="productos-catalogo d-flex flex-row justify-content-center align-items-center flex-wrap gap-3 mb-5">
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Avión_2_Motores.jpg" alt="Vela de Avión">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Avión</p>
+                        <p>Tamaño: 5.8 x 6 cm</p>
+                        <p>Precio: ¢1 000s</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Bebe_Cojin.jpg" alt="Vela de bebé sobre cojin">
-                    <div class="infoProducto-Catalogo">
-                        <p>Bebé sobre almohada</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 6 x 8.8 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Bebe_Cojin.jpg" alt="Vela de bebé sobre cojin">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Bebé sobre almohada</p>
+                        <p>Tamaño: 6 x 8.8 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Busto_Negra.jpg" alt="Busto de mujer negra">
-                    <div class="infoProducto-Catalogo">
-                        <p>Busto de mujer negra</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 10.5 x 6.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢4 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Busto_Negra.jpg" alt="Busto de mujer negra">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Busto de mujer negra</p>
+                        <p>Tamaño: 10.5 x 6.5 cm</p>
+                        <p>Precio: ¢4 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Busto_Mujer.jpg" alt="Busto de mujer">
-                    <div class="infoProducto-Catalogo">
-                        <p>Busto simple </p><!-- Nombre Producto -->
-                        <p>Tamaño: 10 x 6 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢5 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Busto_Mujer.jpg" alt="Busto de mujer">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Busto simple</p>
+                        <p>Tamaño: 10 x 6 cm</p>
+                        <p>Precio: ¢5 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Busto_Ojos_Vendados.jpg" alt="Busto de mujer con los ojos vendados">
-                    <div class="infoProducto-Catalogo">
-                        <p>Busto ojos vendados</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 9 x 6.7 cm </p><!-- Proporciones -->
-                        <p>Precio: ¢3 800</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Busto_Ojos_Vendados.jpg" alt="Busto de mujer con los ojos vendados">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Busto ojos vendados</p>
+                        <p>Tamaño: 9 x 6.7 cm</p>
+                        <p>Precio: ¢3 800</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Cherubin.jpg" alt="Vela de un cherubin">
-                    <div class="infoProducto-Catalogo">
-                        <p>Querubin</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 6 x 5.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Cherubin.jpg" alt="Vela de un cherubin">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Querubin</p>
+                        <p>Tamaño: 6 x 5.5 cm</p>
+                        <p>Precio: ¢1 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Corazon_Floral.jpg" alt="Vela de flores sobre un corazon">
-                    <div class="infoProducto-Catalogo">
-                        <p>Corazon con flores</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7 x 2.8 cm</p><!-- Proporciones -->
-                        <p>Precio: ¢1 700</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Corazon_Floral.jpg" alt="Vela de flores sobre un corazon">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Corazon con flores</p>
+                        <p>Tamaño: 7 x 2.8 cm</p>
+                        <p>Precio: ¢1 700</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Cruz_Florada.jpg" alt="Cruz con flores">
-                    <div class="infoProducto-Catalogo">
-                        <p>Cruz con flores</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 11 x 7.8 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢3 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Cruz_Florada.jpg" alt="Cruz con flores">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Cruz con flores</p>
+                        <p>Tamaño: 11 x 7.8 cm</p>
+                        <p>Precio: ¢3 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Macarons.jpg" alt="Velas en forma de Macarons">
-                    <div class="infoProducto-Catalogo">
-                        <p>Macarons</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Macarons.jpg" alt="Velas en forma de Macarons">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Macarons</p>
+                        <p>Tamaño: 5 cm</p>
+                        <p>Precio: ¢1 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Mano.jpg" alt="Vela en forma de mano con flores encima">
-                    <div class="infoProducto-Catalogo">
-                        <p>Mano</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 10 x 8.5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢1 800</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Mano.jpg" alt="Vela en forma de mano con flores encima">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Mano</p>
+                        <p>Tamaño: 10 x 8.5 cm</p>
+                        <p>Precio: ¢1 800</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Mermeladas.jpg" alt="Velas en frascos con forma de mermelada">
-                    <div class="infoProducto-Catalogo">
-                        <p>Frasco de mermelada</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Mermeladas.jpg" alt="Velas en frascos con forma de mermelada">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Frasco de mermelada</p>
+                        <p>Tamaño: 5 cm</p>
+                        <p>Precio: ¢2 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Niña_Con_Ramo.jpg" alt="Vela de niña con ramo">
-                    <div class="infoProducto-Catalogo">
-                        <p>Niña con ramo </p><!-- Nombre Producto -->
-                        <p>Tamaño: 7.5 x 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 500</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Niña_Con_Ramo.jpg" alt="Vela de niña con ramo">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Niña con ramo</p>
+                        <p>Tamaño: 7.5 x 5 cm</p>
+                        <p>Precio: ¢2 500</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Pelota_Fuchibol.jpg" alt="Vela de pelota de futbol">
-                    <div class="infoProducto-Catalogo">
-                        <p>Bola de fútbol</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 5 x 5 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢3 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Pelota_Fuchibol.jpg" alt="Vela de pelota de futbol">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Bola de fútbol</p>
+                        <p>Tamaño: 5 x 5 cm</p>
+                        <p>Precio: ¢3 000</p>
                     </div>
                 </article>
 
-                <article class="producto-Catalogo">
-                    <img class="img-Catalogo" src="../../../Multimedia/imgs Artivelas/Virgencita.jpg" alt="Vela de la virgen">
-                    <div class="infoProducto-Catalogo">
-                        <p>Virgencita</p> <!-- Nombre Producto -->
-                        <p>Tamaño: 7 x 4.2 cm</p> <!-- Proporciones -->
-                        <p>Precio: ¢2 000</p> <!-- Precio -->
+                <article class="producto-catalogo d-flex flex-column align-items-center">
+                    <img class="img-catalogo" src="../../../Multimedia/imgs Artivelas/Virgencita.jpg" alt="Vela de la virgen">
+                    <div class="info-producto-catalogo bg-rosa rounded-4 py-2 px-3 text-center">
+                        <p>Virgencita</p>
+                        <p>Tamaño: 7 x 4.2 cm</p>
+                        <p>Precio: ¢2 000</p>
                     </div>
                 </article>
             </div>
         </section>
     </main>
-    <footer class="footer">
-        <section class="info-footer">
-            <img class="img-info-footer" src="../../../Multimedia/imgs Artivelas/Logo_Artivelas_Circular.png" alt=""><!-- Logo -->
-            <p class="texto-info-footer">Desde el taller, cada vela nace con paciencia, amor por los detalles y la ilusión de formar parte de sus momentos más especiales.</p> <!-- Eslogan -->
+
+
+    <footer class="border-top border-dark mt-lg-4 mb-5 mb-lg-0 d-flex flex-column flex-lg-row justify-content-around">
+        <section class="border-bottom border-dark border-lg-0 border-lg-end py-3 px-3 d-flex flex-column align-items-center align-items-lg-start w-100 w-lg-33">
+            <img class="img-info-footer m-1 align-self-start" src="../../../Multimedia/imgs Artivelas/Logo_Artivelas_Circular.png" alt="Logo de Artivelas">
+            <p class="w-100 fs-6 lh-base">Desde el taller, cada vela nace con paciencia, amor por los detalles y la ilusión de formar parte de sus momentos más especiales.</p>
         </section>
 
-        <section class="legal-footer">
-            <h4 class="subtitulo-legal-footer">Información legal</h4> <!-- Subtitulo -->
-            <p class="texto-legal-footer">&copy Copyright 2026  Artivelas.com</p> <!-- Información de derechos de autor -->
+        <section class="border-top border-bottom border-dark py-3 px-3 d-flex flex-column align-items-start align-items-lg-center w-100">
+            <h4 class="mb-1 ps-2">Información legal</h4>
+            <p class="ps-2 fs-6 lh-base">&copy; Copyright 2026 Artivelas.com</p>
         </section>
 
-        <section class="redes-footer">
-            <h4 class="subtitulo-redes-footer">Contactos</h4> <!-- Subtitulo -->
-            <a href="https://wa.me/50660261973" target="_blank"><img class="whatsapp-icono-footer" src="../../../Multimedia/imgs Artivelas/WhatsApp_icon.png" alt="Logo de Whatsapp"></a> <!-- Logo Whatsapp -->
-            <p class="numero-whatsapp-footer"><a href="https://wa.me/50660261973" target="_blank">+506 6026 1973</a></p> <!-- Numero de telefono -->
-            <a href="https://www.facebook.com/manualidadesalic" target="_blank"><img class="facebook-icono-footer" src="../../../Multimedia/imgs Artivelas/Facebook_Logo.png" alt="Logo de Facebook"></a> <!-- Logo Facebook -->
-            <a class="enlace-facebook-footer" href="https://www.facebook.com/manualidadesalic" target="_blank">Facebook.com/Artivelas</a> <!-- Link de la página de Facebook -->
-            <a href="https://www.instagram.com/artivelas_cr?igsh=MXA2YzM2Y3BjYm1vcQ==" target="_blank"><img class="instagram-icono-footer" src="../../../Multimedia/imgs Artivelas/Instagram_icon.png" alt="Logo de Instagram"></a> <!-- Logo de Instragram -->
-            <a class="enlace-instagram-footer" href="https://www.instagram.com/artivelas_cr?igsh=MXA2YzM2Y3BjYm1vcQ==" target="_blank">Instagram.com/Artivelas</a> <!-- Link de la página de Instagram -->
+        <section class="border-top border-dark py-3 px-2 d-flex flex-column justify-content-evenly w-100">
+            <h4>Contactos</h4>
+            <div class="d-flex flex-row align-items-center gap-3">
+                <a href="https://wa.me/50660261973" target="_blank"><img class="whatsapp-icono-footer" src="../../../Multimedia/imgs Artivelas/WhatsApp_icon.png" alt="Logo de Whatsapp"></a>
+                <p class="mb-3 fs-6"><a class="text-decoration-none text-black" href="https://wa.me/50660261973" target="_blank">+506 6026 1973</a></p>
+            </div>
+
+            <div class="d-flex flex-row align-items-center gap-3">
+                <a href="https://www.facebook.com/manualidadesalic" target="_blank"><img class="facebook-icono-footer" src="../../../Multimedia/imgs Artivelas/Facebook_Logo.png" alt="Logo de Facebook"></a>
+                <a class="text-decoration-none text-black mb-3 fs-6" href="https://www.facebook.com/manualidadesalic" target="_blank">Facebook.com/Artivelas</a>
+            </div>
+
+            <div class="d-flex flex-row align-items-center gap-3">
+                <a href="https://www.instagram.com/artivelas_cr?igsh=MXA2YzM2Y3BjYm1vcQ==" target="_blank"><img class="instagram-icono-footer" src="../../../Multimedia/imgs Artivelas/Instagram_icon.png" alt="Logo de Instagram"></a>
+                <a class="text-decoration-none text-black mb-3 fs-6" href="https://www.instagram.com/artivelas_cr?igsh=MXA2YzM2Y3BjYm1vcQ==" target="_blank">Instagram.com/Artivelas</a>
+            </div>
         </section>
     </footer>
 </body>
