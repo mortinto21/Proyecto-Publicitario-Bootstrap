@@ -7,89 +7,127 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Estilos de marca (sobre Bootstrap) -->
     <link rel="stylesheet" href="../CSS/style.css">
 </head>
 <body>
-    <div id="container">
-        <header>
-            <section id="encabezado">
-                <article id="imgLogotipoKena">
+
+    <div class="kena-topbar d-none d-md-block">
+        <div class="container d-flex justify-content-between">
+            <span>Mercado Municipal de Palmares, Local 58</span>
+            <a href="https://wa.me/50683428483" target="_blank" rel="noopener">WhatsApp: +506 8342 8483</a>
+        </div>
+    </div>
+
+    <header>
+        <nav class="navbar navbar-expand-md navbar-kena py-3">
+            <div class="container">
+                <a class="navbar-brand" href="../IndexKena.html">
                     <img src="../../../Multimedia/Imgs Peluqueria/Logo Peluqueria Kena.jpg" alt="Logotipo Peluquería Kena">
-                </article>
-                <article>
-                    <h1>Más que un cambio de look, una nueva versión de ti</h1>
-                </article>
-            </section>
-            <section id="kenaNav">
-                    <nav>
-                        <ul>
-                            <li><a href="../IndexKena.html">Inicio</a></li>
-                            <li><a href="serviciosKena.html">Servicios</a></li>
-                            <li><a href="contactosKena.html">Contacto</a></li>
-                        </ul>
-                    </nav>
-                </section>
-        </header>
-        
-        <div id="content">
-            <main>
-                <div class="cuadroContacto">
-                    <div class="tarjetaContacto">
-                        <section class="bloqueContacto">
+                    Peluquería Kena
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#kenaNavbar" aria-controls="kenaNavbar" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="kenaNavbar">
+                    <ul class="navbar-nav ms-auto text-center">
+                        <li class="nav-item"><a class="nav-link" href="../IndexKena.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="serviciosKena.html">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contactosKena.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="kena-hero py-4">
+            <div class="container">
+                <p class="kena-eyebrow mb-2">Le esperamos</p>
+                <h1 class="h2 mb-0">Reserve su espacio</h1>
+            </div>
+        </section>
+    </header>
+
+    <div id="content">
+        <main class="py-5">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!-- Columna izquierda: reserva + horario -->
+                    <div class="col-lg-6 d-flex flex-column gap-4">
+                        <div class="kena-card">
                             <h2>Reserve su Espacio</h2>
                             <p>Será un gusto recibirle. Para mantener la atención exclusiva y sin prisas, le invito a agendar su cita mediante un mensaje, llamada o visitándonos directamente en el local.</p>
-                            <p class="resaltado">WhatsApp: +506 8342 8483</p>
-                        </section>
- 
-                        <section class="bloqueContacto">
+                            <a class="kena-whatsapp text-decoration-none" href="https://wa.me/50683428483" target="_blank" rel="noopener">
+                                WhatsApp: +506 8342 8483
+                            </a>
+                        </div>
+
+                        <div class="kena-card">
                             <h2>Horario de atención</h2>
-                            <p>Lunes a Sábado: 11 am a 6 pm</p>
-                            <p>Domingo: <strong>Cerrado</strong></p>
-                        </section>
+                            <table class="table table-borderless mb-0">
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold">Lunes a Sábado</td>
+                                        <td>11 am a 6 pm</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Domingo</td>
+                                        <td><strong>Cerrado</strong></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
-                    
-                    <div class="tarjetaContacto">
-                        <section class="bloqueContacto">
+
+                    <!-- Columna derecha: mapa + dirección -->
+                    <div class="col-lg-6 d-flex flex-column gap-4">
+                        <div class="kena-card">
                             <h2>Nuestra Ubicación</h2>
-                            <div class="contMapa">
+                            <div class="kena-map-wrap">
                                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d245.5336332837943!2d-84.43364462116342!3d10.054918429518775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa05bfac10aef33%3A0x2cc212ec7036c9c6!2sKENA%20Peluquer%C3%ADa!5e0!3m2!1ses-419!2scr!4v1784239628711!5m2!1ses-419!2scr" title="Mapa de ubicación de Peluquería Kena" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                             </div>
-                        </section>
-                        
-                        <section class="bloqueContacto">
+                        </div>
+
+                        <div class="kena-card">
                             <h2>Dirección</h2>
-                            <p>Al frente del Parque Central de Palmares. Dentro del Mercado Municipal de Palmares, Local N° 58</p>
-                        </section>
+                            <p class="mb-0">Al frente del Parque Central de Palmares. Dentro del Mercado Municipal de Palmares, Local N° 58</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="kena-footer">
+        <div class="container">
+            <div class="row gy-4 align-items-start">
+                <div class="col-md-4 imgF">
+                    <img src="../../../Multimedia/Imgs Peluqueria/Logo Peluqueria Kena.jpg" alt="Logotipo de Peluqueria Kena" class="mb-3">
+                    <h2 class="h5">Peluquería Kena</h2>
+                </div>
+                <div class="col-md-8">
+                    <div class="fila-info">
+                        <img class="icono" src="../../../Multimedia/Iconos/Icono Localizacion.PNG" alt="Icono Localizacion">
+                        <p class="mb-0">Mercado Municipal de Palmares, Local 58</p>
+                    </div>
+                    <div class="fila-info">
+                        <img class="icono" src="../../../Multimedia/Iconos/Icono Telefono.PNG" alt="Icono Telefono">
+                        <p class="mb-0">+506 8342 8483</p>
+                    </div>
+                    <div class="fila-info">
+                        <img class="icono" src="../../../Multimedia/Iconos/Icono Calendario.PNG" alt="Icono Horario">
+                        <p class="mb-0">Horario: Lunes a Sábado de 11 am a 6 pm</p>
                     </div>
                 </div>
-            </main>
+            </div>
+            <hr>
+            <p id="derechos" class="text-center mb-0">Peluquería Kena &copy; 2026 Powered by <a href="../../../index.html">JYA Atlas</a></p>
         </div>
-        
-        <footer>
-            <section class="contF">
-                    <article class="imgF">
-                        <img src="../../../Multimedia/Imgs Peluqueria/Logo Peluqueria Kena.jpg" alt="Logotipo de Peluqueria Kena">
-                    </article>
-                    <div class="infoContacto">
-                        <article class="filaInfo">
-                                <img class="icono" src="../../../Multimedia/Iconos/Icono Localizacion.PNG" alt="Icono Localizacion">
-                                <p>Mercado Municipal de Palmares, Local 58</p>
-                        </article>
-                        <article class="filaInfo">
-                                <img class="icono" src="../../../Multimedia/Iconos/Icono Telefono.PNG" alt="Icono Telefono">
-                                <p>+506 8342 8483</p>    
- 
-                        </article> 
-                        <article class="filaInfo">  
-                                <img class="icono" src="../../../Multimedia/Iconos/Icono Calendario.PNG" alt="Icono Horario">
-                                <p>Horario: Lunes a Sábado de 11 am a 6 pm</p>
-                        </article>
-                    </div>
-            </section>
-            <article id="derechos">
-                <p>Peluquería Kena &copy; 2026 Powered by <a href="../../../index.html">JYA Atlas</a></p>
-            </article>
-        </footer>
-    </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
